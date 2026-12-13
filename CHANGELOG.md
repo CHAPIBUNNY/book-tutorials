@@ -18,3 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - 2026-12-13: Track READMEs describe each tutorial, how to run it and the matching book chapters.
+
+### Fixed
+
+- 2026-12-13: Build It Right export now rounds values to 4 decimals instead of 2, so Inputs C7 (monthly churn) shows 0.025 instead of 0.03. Regenerated `build-it-right/data/model_export.csv` and re-ran the tutorial notebook; all five checks still fail and the findings are unchanged.

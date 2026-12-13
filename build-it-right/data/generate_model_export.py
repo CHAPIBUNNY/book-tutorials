@@ -126,7 +126,7 @@ for _ in range(200):
 
 for x in cells:
     if x["row"] != 3:
-        x["value"] = round(vals[f"{x['sheet']}!{x['cell']}"], 2)
+        x["value"] = round(vals[f"{x['sheet']}!{x['cell']}"], 4)
 
 df = pd.DataFrame(cells)[["sheet", "cell", "row", "label", "unit", "header_month", "value", "formula"]]
 if __name__ == "__main__":
