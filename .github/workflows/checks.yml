@@ -1,0 +1,40 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fail on non-ASCII characters
+        run: |
+          fail=0
+          while IFS= read -r -d '' f; do
+            if LC_ALL=C grep -n '[^[:print:][:space:]]' -- "$f"; then
+              echo "::error file=$f::Non-ASCII characters found in $f"
+              fail=1
+            fi
+          done < <(git ls-files -z)
+          exit $fail
+
+      - name: Fail on tracked PDF or Excel files
+        run: |
+          bad=$(git ls-files | grep -Ei '\.(pdf|xlsx)$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Tracked .pdf or .xlsx files found:"
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: Fail on FRED references
+        run: |
+          needle="fred"".stlouisfed"
+          if git grep -I -n -i -F "$needle"; then
+            echo "::error::Reference to FRED found. Use synthetic or official-agency data (Eurostat, ECB) instead."
+            exit 1
+          fi
