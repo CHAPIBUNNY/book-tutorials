@@ -8,4 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- 2026-12-13: First tutorial in each track.
+  - Forecast in Code: "Why the model that wins on paper comes 4th" (`forecast-in-code/notebooks/walk-forward-backtest.ipynb`). Single holdout versus expanding-window walk-forward backtest, five methods scored with MASE by horizon, plus `forecast-in-code/sql/mase_by_horizon.sql` for PostgreSQL 17. Synthetic data and seeded generator in `forecast-in-code/data/`.
+  - Stress-Test: "Turning a point forecast into a stress-tested range" (`stress-test/notebooks/stress-tested-range.ipynb`). Tornado on realistic ranges, linked scenarios and a 10,000-trial correlated Monte Carlo on a synthetic driver-based cash model. Inputs in `stress-test/data/drivers.csv`.
+  - Build It Right: "Five structural checks that catch broken financial models" (`build-it-right/notebooks/five-structural-checks.ipynb`). Balance, signs and units, hard-codes, circularity and time-axis checks on a synthetic model exported to CSV. Data and deterministic generator in `build-it-right/data/`.
+
 - 2026-12-13: Initial scaffold. README with the three tracks (Build It Right, Stress-Test, Forecast in Code), placeholder track READMEs, notebook header template, contributing rules, MIT and CC BY 4.0 licenses, requirements, a gitignore that excludes paid material, and a checks workflow.
+
+### Changed
+
+- 2026-12-13: Track READMEs describe each tutorial, how to run it and the matching book chapters.

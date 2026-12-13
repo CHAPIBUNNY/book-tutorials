@@ -1,0 +1,10 @@
+input,label,unit,kind,low,likely,high,note
+opening_cash,Opening cash,EUR,fact,160000,160000,160000,Bank balance at the start of January 2027
+opening_customers,Opening customers,customers,fact,900,900,900,Paying customers at the start of January 2027
+price,Price per customer,EUR per month,decision,49,49,49,Set by the business; not uncertain
+marketing,Marketing spend,EUR per month,decision,14000,14000,14000,The decision being tested
+cac,Cost per new customer,EUR,assumption,140,165,215,P10 / likely / P90; lopsided upwards
+churn,Monthly churn,share of customers,assumption,0.020,0.028,0.042,P10 / likely / P90; lopsided upwards
+var_cost,Variable costs,share of revenue,assumption,0.22,0.25,0.29,P10 / likely / P90
+fixed_costs,Fixed costs,EUR per month,assumption,34000,36000,41000,P10 / likely / P90; a hire or a rent review moves it up
+safety_line,Safety line,EUR,decision,75000,75000,75000,Lowest month-end cash the business accepts
