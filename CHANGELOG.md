@@ -17,6 +17,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- 2026-12-27: Prepared the repository to go public. Search-friendly titles on the main README and the three track READMEs, an Open in Colab badge for each notebook on the main README and its track README, and a free sample link next to the full book link in each notebook header. Removed the placeholder tutorial-page lines and the notes that referred to the repository as private.
+
 - 2026-12-13: Track READMEs describe each tutorial, how to run it and the matching book chapters.
 
 ### Fixed

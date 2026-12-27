@@ -1,12 +1,13 @@
-# Stress-Test Your Financial Model
+# Stress-Test Your Financial Model: Scenario, Sensitivity and Monte Carlo Stress-Testing
 
 This track covers testing a financial model's assumptions with scenarios and sensitivity analysis, using Excel workbooks plus SQL and Python companions.
 
 - Full book: [https://vanzylsoul.gumroad.com/l/dxmbcc](https://vanzylsoul.gumroad.com/l/dxmbcc)
-- Free sample: [https://vanzylsoul.gumroad.com/l/tkksh](https://vanzylsoul.gumroad.com/l/tkksh)
-- Tutorial page: coming soon
+- Free sample (Chapter 7): [https://vanzylsoul.gumroad.com/l/tkksh](https://vanzylsoul.gumroad.com/l/tkksh)
 
 ## Tutorial: Turning a point forecast into a stress-tested range
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CHAPIBUNNY/book-tutorials/blob/main/stress-test/notebooks/stress-tested-range.ipynb)
 
 Notebook: [`notebooks/stress-tested-range.ipynb`](notebooks/stress-tested-range.ipynb)
 
@@ -29,7 +30,7 @@ cd stress-test/notebooks
 jupyter lab stress-tested-range.ipynb
 ```
 
-Run the cells top to bottom. The notebook reads its data from `../data/`, or from the raw GitHub URL when the file is not there (for example in Colab, once the repository is public).
+Run the cells top to bottom. The notebook reads its data from `../data/`, or from the raw GitHub URL when the file is not there (for example in Colab).
 
 Going further: Chapters 4 to 6 of *Stress-Test Your Financial Model* cover setting and calibrating realistic ranges, two-way tables and early-warning signals for scenarios, and how many Monte Carlo trials you need, with Excel workbooks plus SQL and Python companions.
 
@@ -42,4 +43,4 @@ All data in this track is synthetic. The simulation is seeded (seed 2027), so th
 
 [Back to the main README](../README.md)
 
-Last updated: 2026-12-13
+Last updated: 2026-12-27
